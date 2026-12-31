@@ -1,30 +1,144 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Uzma Zuman - Flutter Developer Portfolio</title>
-    <meta name="description" content="Professional Flutter Developer with expertise in cross-platform mobile app development, Firebase integration, and modern UI/UX design." />
-    <meta name="author" content="Uzma Zuman" />
-    <meta name="keywords" content="Flutter Developer, Mobile App Development, Cross-platform, Firebase, Dart, UI/UX Design" />
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uzma Zuman | Flutter and AI/ML Developer</title>
+<meta name="description" content="Portfolio of Uzma Zuman, final-year BS Computer Science student and Flutter and AI/ML developer building intelligent mobile systems.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <a class="brand" href="#main-content" aria-label="Uzma Zuman home">UZ<span>.</span></a>
+  <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" aria-label="Main navigation">
+    <a href="#work">Work</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main-content" tabindex="-1">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Sahiwal, Pakistan · Expected July 2027</p>
+      <h1>Intelligent mobile systems, built end to end.</h1>
+      <p class="lead">I am Uzma Zuman, a final-year BS Computer Science student at the University of Sahiwal and a Flutter Developer and AI/ML Developer at Sotiq Cortex. I build cross-platform applications that connect thoughtful interfaces with APIs, data, and applied artificial intelligence.</p>
+      <div class="actions">
+        <a class="button primary" href="#work">Explore projects</a>
+        <a class="button" href="assets/Uzma_Zuman_CV.pdf" download>Download CV</a>
+      </div>
+      <ul class="facts" aria-label="Profile facts">
+        <li><strong>3.56/4.00</strong><span>CGPA to sixth semester</span></li>
+        <li><strong>Since 2024</strong><span>Flutter development experience</span></li>
+        <li><strong>AI + mobile</strong><span>Research and product direction</span></li>
+      </ul>
+    </div>
+    <aside class="hero-panel" aria-label="Current focus">
+      <p class="panel-label">Current focus</p>
+      <h2>Applied AI people can actually use</h2>
+      <p>Mobile interfaces for AI assistants, agricultural decision support, real-time information, and complete everyday service flows.</p>
+      <div class="orbit" aria-hidden="true"><i></i><i></i><i></i><b>AI</b></div>
+      <p class="small">Status labels are shown honestly: ongoing work and prototypes are not presented as finished products.</p>
+    </aside>
+  </section>
 
-    <meta property="og:title" content="Uzma Zuman - Flutter Developer Portfolio" />
-    <meta property="og:description" content="Professional Flutter Developer specializing in cross-platform mobile applications with Firebase integration." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+  <section id="work" class="section">
+    <div class="section-heading"><p class="eyebrow">Selected work</p><h2>Projects and case studies</h2><p>Public repositories are linked where available. Client and prototype work is described without exposing confidential material.</p></div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI</button>
+      <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Mobile</button>
+      <button type="button" class="filter" data-filter="interactive" aria-pressed="false">Interactive systems</button>
+    </div>
+    <p id="filter-status" class="visually-hidden" role="status" aria-live="polite">Showing all 7 projects.</p>
+    <div class="project-grid">
+      <article class="project featured" data-tags="ai mobile interactive">
+        <div class="project-top"><span class="status prototype">Prototype</span><span>01</span></div>
+        <h3>ORVEN AI</h3>
+        <p>Full-stack AI assistant prototype with chatbot, image generation and vision integration, authentication, conversation history, backend APIs, MongoDB storage, and light and dark themes.</p>
+        <dl><dt>Question</dt><dd>How can a mobile interface keep AI interaction understandable while responses, images, and history move between client and backend?</dd><dt>Built with</dt><dd>Flutter, Dart, Python, MongoDB, REST APIs, Hugging Face APIs</dd><dt>Evidence</dt><dd>Working prototype described in CV. Public demo and repository link to be added only after access and confidentiality checks.</dd></dl>
+      </article>
+      <article class="project" data-tags="ai mobile">
+        <div class="project-top"><span class="status ongoing">Ongoing</span><span>02</span></div>
+        <h3>Smart Farming App</h3>
+        <p>AI-powered agriculture application in development, combining machine learning with mobile decision support for agricultural choices.</p>
+        <dl><dt>Direction</dt><dd>Uncertainty-aware alerts, clear feedback, and usable input flows for non-specialist users.</dd><dt>Built with</dt><dd>Flutter, Dart, Python, machine learning</dd><dt>Evidence</dt><dd>Ongoing project. No accuracy, user, or field result is claimed.</dd></dl>
+      </article>
+      <article class="project" data-tags="mobile interactive">
+        <div class="project-top"><span class="status public">Public repository</span><span>03</span></div>
+        <h3>Global Weather App</h3>
+        <p>Flutter weather application showing current conditions and five-day forecasts by city search or device location, with pull-to-refresh and Provider state management.</p>
+        <dl><dt>Built with</dt><dd>Flutter, Dart, Provider, OpenWeatherMap API, Geolocator</dd><dt>Interaction</dt><dd>Search, location permission, loading, refresh, and forecast states.</dd></dl>
+        <a href="https://github.com/Uzma-Zuman/Global_Weather_App" target="_blank" rel="noopener noreferrer" aria-label="View GitHub repository (opens in a new tab)">View GitHub repository</a>
+      </article>
+      <article class="project" data-tags="mobile interactive">
+        <div class="project-top"><span class="status public">Public repository</span><span>04</span></div>
+        <h3>MoneyTarget</h3>
+        <p>Offline-first savings and income tracker with monthly, weekly, and yearly targets, progress visualisation, history, currency selection, and persistent themes.</p>
+        <dl><dt>Built with</dt><dd>Flutter, Dart, Material 3, SharedPreferences, intl</dd><dt>Interaction</dt><dd>Goal setting, progress feedback, remaining balance, and period filtering.</dd></dl>
+        <a href="https://github.com/Uzma-Zuman/money-target-app" target="_blank" rel="noopener noreferrer" aria-label="View GitHub repository (opens in a new tab)">View GitHub repository</a>
+      </article>
+      <article class="project" data-tags="mobile interactive">
+        <div class="project-top"><span class="status review">Documentation review</span><span>05</span></div>
+        <h3>Event Management App</h3>
+        <p>Pinned public Flutter repository. Its current README is still the default Flutter starter text, so this entry will be expanded only after functionality, role, and screenshots are verified.</p>
+        <a href="https://github.com/Uzma-Zuman/event-management-app" target="_blank" rel="noopener noreferrer" aria-label="View GitHub repository (opens in a new tab)">View GitHub repository</a>
+      </article>
+      <article class="project" data-tags="mobile interactive">
+        <div class="project-top"><span class="status review">Documentation review</span><span>06</span></div>
+        <h3>Routine Planner</h3>
+        <p>Pinned public Flutter repository with assets and platform folders. Scheduling, goals, and feedback features need direct verification before detailed claims are published.</p>
+        <a href="https://github.com/Uzma-Zuman/routine-planer" target="_blank" rel="noopener noreferrer" aria-label="View GitHub repository (opens in a new tab)">View GitHub repository</a>
+      </article>
+      <article class="project" data-tags="mobile interactive">
+        <div class="project-top"><span class="status case">Case study</span><span>07</span></div>
+        <h3>GoodEats and SellZone</h3>
+        <p>Complete mobile commerce flows covering authentication, browsing, menus or products, cart, checkout, order flow, and Firebase data integration.</p>
+        <dl><dt>Built with</dt><dd>Flutter, Dart, Firebase Authentication, Cloud Firestore</dd><dt>Evidence</dt><dd>CV project descriptions. Screenshots and public links pending ownership and confidentiality confirmation.</dd></dl>
+      </article>
+    </div>
+  </section>
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@lovable_dev" />
-    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
-    <script type="module" crossorigin src="/uzma-zuman-portfolio/assets/index-Csp0x8A3.js"></script>
-    <link rel="stylesheet" crossorigin href="/uzma-zuman-portfolio/assets/index-CVWtrKRS.css">
-  </head>
+  <section id="research" class="section split">
+    <div><p class="eyebrow">Research interests</p><h2>Questions I want to study next</h2></div>
+    <div class="research-list">
+      <article><h3>Human-centred intelligent systems</h3><p>Interfaces that explain uncertainty, waiting, failure, and next actions in AI-supported mobile products.</p></article>
+      <article><h3>Applied machine learning</h3><p>Practical models for agriculture and public services, evaluated honestly with suitable data and clear limitations.</p></article>
+      <article><h3>NLP, RAG, and agentic AI</h3><p>Retrieval and agent concepts connected to useful applications, with attention to reliability and user control.</p></article>
+      <article><h3>Interactive technologies</h3><p>Feedback loops, progression, real-time state, and prototyping methods that transfer from mobile systems to games and immersive experiences.</p></article>
+    </div>
+  </section>
 
-  <body>
-    <div id="root"></div>
-  </body>
+  <section id="skills" class="section">
+    <div class="section-heading"><p class="eyebrow">Technical range</p><h2>Skills grounded in project work</h2></div>
+    <div class="skill-grid">
+      <article><h3>Mobile</h3><p>Flutter, Dart, Flutter Web, responsive UI, GetX, Provider, navigation, authentication, state management</p></article>
+      <article><h3>Backend and data</h3><p>Python, FastAPI, Django, REST APIs, JSON, Firebase, Cloud Firestore, MongoDB, MySQL, MS SQL Server</p></article>
+      <article><h3>AI and ML</h3><p>Data preprocessing, model training and evaluation, ANN, CNN, RNN, basic GANs, NLP, Transformers, RAG, agentic AI concepts</p></article>
+      <article><h3>Tools</h3><p>Git, GitHub, Android Studio, Visual Studio Code, Google Colab, Gradio, Figma, Canva</p></article>
+    </div>
+  </section>
+
+  <section id="about" class="section split about">
+    <div><p class="eyebrow">About</p><h2>Developer, student, builder</h2></div>
+    <div>
+      <p>I am completing a BS in Computer Science at the University of Sahiwal, currently in my seventh semester, with expected graduation in July 2027. My experience includes freelance Flutter development since July 2024, an internship at Jeux Developers, a remote Flutter role at Milky Way IT Solution, and my current Flutter Developer and AI/ML Developer role at Sotiq Cortex.</p>
+      <p>I am also completing professional AI and ML training at Corvit Systems covering neural networks, NLP, Transformers, RAG, agentic AI concepts, model training, and evaluation.</p>
+      <p class="note">AI assistance disclosure: portfolio writing, documentation, and future code improvements may be AI-assisted. Original project status, personal contributions, and later improvements will be distinguished in repository documentation. I review and must be able to explain work presented under my name.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <p class="eyebrow">Contact</p>
+    <h2>Let us build useful intelligent systems.</h2>
+    <p>For Master's, research, assistantship, and graduate engineering opportunities beginning after July 2027.</p>
+    <div class="actions">
+      <a class="button primary" href="mailto:uzmazuman42@gmail.com">uzmazuman42@gmail.com</a>
+      <a class="button" href="https://github.com/Uzma-Zuman" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)">GitHub</a>
+      <a class="button" href="https://www.linkedin.com/in/uzma-zuman-329b0637b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)">LinkedIn</a>
+    </div>
+  </section>
+</main>
+<footer><p>© <span id="year"></span> Uzma Zuman. Built as a local portfolio draft pending deployment approval.</p></footer>
+<script src="script.js"></script>
+</body>
 </html>
