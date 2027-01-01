@@ -49,7 +49,7 @@
       <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Mobile</button>
       <button type="button" class="filter" data-filter="interactive" aria-pressed="false">Interactive systems</button>
     </div>
-    <p id="filter-status" class="visually-hidden" role="status" aria-live="polite">Showing all 7 projects.</p>
+    <p id="filter-status" class="visually-hidden" role="status" aria-live="polite">Showing all 14 projects.</p>
     <div class="project-grid">
       <article class="project featured" data-tags="ai mobile interactive">
         <div class="project-top"><span class="status prototype">Prototype</span><span>01</span></div>
@@ -95,6 +95,50 @@
         <p>Complete mobile commerce flows covering authentication, browsing, menus or products, cart, checkout, order flow, and Firebase data integration.</p>
         <dl><dt>Built with</dt><dd>Flutter, Dart, Firebase Authentication, Cloud Firestore</dd><dt>Evidence</dt><dd>CV project descriptions. Screenshots and public links pending ownership and confidentiality confirmation.</dd></dl>
       </article>
+      <article class="project" data-tags="ai interactive">
+        <div class="project-top"><span class="status prototype">Prototype, AI-assisted</span><span>08</span></div>
+        <h3>Uncertainty-Aware Mobile AI Evaluation Lab</h3>
+        <p>Calibration, abstention, latency and offline-queue evaluation tooling with clearly labelled synthetic demonstration data. Synthetic output is not a model result.</p>
+        <dl><dt>Built with</dt><dd>JavaScript, ECE, Brier score, selective prediction</dd><dt>Evidence</dt><dd>8 logic tests passing. Live synthetic demo deployed; genuine Iris evaluation kept separate in repository.</dd></dl><p><a href="https://uzma-zuman.github.io/uncertainty-mobile-ai-lab/" target="_blank" rel="noopener noreferrer">Live demo</a> · <a href="https://github.com/Uzma-Zuman/uncertainty-mobile-ai-lab" target="_blank" rel="noopener noreferrer">Repository</a></p>
+      </article>
+      <article class="project" data-tags="ai">
+        <div class="project-top"><span class="status prototype">Prototype, AI-assisted</span><span>09</span></div>
+        <h3>Explainable Plant Health and Smart Farming Evaluation</h3>
+        <p>FastAPI decision-support prototypes with explanations, uncertainty abstention and reproducible evaluation. Smart Farming metrics are from labelled synthetic data only, not field performance.</p>
+        <dl><dt>Built with</dt><dd>Python, FastAPI, scikit-learn, SQLite</dd><dt>Evidence</dt><dd>Local tests passing. Code published, backend not hosted. Licensed field dataset and personal defence work pending.</dd></dl><p><a href="https://github.com/Uzma-Zuman/explainable-plant-health" target="_blank" rel="noopener noreferrer">Repository</a></p>
+      </article>
+      <article class="project" data-tags="ai mobile">
+        <div class="project-top"><span class="status prototype">Backend prototype, AI-assisted</span><span>10</span></div>
+        <h3>ORVEN Backend Prototype</h3>
+        <p>Testable FastAPI and SQLite authentication, chat and history service using a labelled local responder. No external AI provider is called in this prototype.</p>
+        <dl><dt>Built with</dt><dd>FastAPI, SQLite, PBKDF2, bearer sessions</dd><dt>Evidence</dt><dd>3 API tests passing locally. Original ORVEN integration verification pending.</dd></dl>
+      </article>
+      <article class="project" data-tags="interactive">
+        <div class="project-top"><span class="status prototype">Design study, AI-assisted</span><span>11</span></div>
+        <h3>Signal Sprout</h3>
+        <p>Playable route-planning mini-game with waves, hazards, pause and best-score persistence, created as a January 2027 interactive design study for REPLAY preparation.</p>
+        <dl><dt>Built with</dt><dd>HTML, CSS, JavaScript, Canvas</dd><dt>Evidence</dt><dd>Live demo deployed. Personal mechanic changes, playtest log and post-mortem pending.</dd></dl>
+        <p><a href="https://uzma-zuman.github.io/signal-sprout-replay-study/" target="_blank" rel="noopener noreferrer">Live demo</a> · <a href="https://github.com/Uzma-Zuman/signal-sprout-replay-study" target="_blank" rel="noopener noreferrer">Repository</a></p>
+      </article>
+      <article class="project" data-tags="ai interactive">
+        <div class="project-top"><span class="status prototype">Full-stack, AI-assisted</span><span>12</span></div>
+        <h3>Evidence Desk</h3>
+        <p>Research-paper triage and screening platform: TF-IDF relevance ranking, claim detection, evidence signals, BibTeX and RIS import, duplicate merging, reviewer decisions and Markdown, CSV and JSON export, with persistent user accounts.</p>
+        <dl><dt>Built with</dt><dd>Node.js, JavaScript, TF-IDF from scratch, Neon Postgres, Vercel</dd><dt>Evidence</dt><dd>33 automated tests passing. Code published; deployed on Vercel with Neon Postgres persistence. Synthetic samples labelled; screening support only, not peer review.</dd></dl>
+        <p><a href="https://github.com/Uzma-Zuman/evidence-desk" target="_blank" rel="noopener noreferrer">Repository</a></p>
+      </article>
+      <article class="project" data-tags="ai interactive">
+        <div class="project-top"><span class="status prototype">Prototype, AI-assisted</span><span>13</span></div>
+        <h3>Multi-Agent Research Assistant</h3>
+        <p>Six specialised agents for planning, retrieval, verification, citation, analysis and reporting, with BM25 retrieval, persistent per-user memory, execution tracing and a human approval checkpoint before export. Optional LLM tool-calling is off by default; deterministic agents run without a key.</p>
+        <dl><dt>Built with</dt><dd>Node.js, BM25, SQLite locally, Neon Postgres on Vercel, Flutter-ready REST API</dd><dt>Evidence</dt><dd>58 automated tests passing. Labelled synthetic evaluation: recall at 5 = 1.0, citation coverage 1.0. Repository publication and live deployment pending.</dd></dl>
+      </article>
+      <article class="project" data-tags="ai">
+        <div class="project-top"><span class="status prototype">Prototype, AI-assisted</span><span>14</span></div>
+        <h3>Agentic RAG</h3>
+        <p>Document ingestion, sentence-aware chunking with offsets, hybrid BM25 and TF-IDF retrieval, grounded extractive answers with chunk citations, abstention when evidence is weak, and claim verification. Lexical retrieval, not neural embeddings.</p>
+        <dl><dt>Built with</dt><dd>Python standard library, SQLite locally, Neon Postgres history on Vercel</dd><dt>Evidence</dt><dd>37 automated tests passing. Synthetic evaluation recall at 5 = 1.0, abstention accuracy 0.846 including paraphrase limits. Repository publication and live deployment pending.</dd></dl>
+      </article>
     </div>
   </section>
 
@@ -138,7 +182,7 @@
     </div>
   </section>
 </main>
-<footer><p>© <span id="year"></span> Uzma Zuman. Built as a local portfolio draft pending deployment approval.</p></footer>
+<footer><p>© <span id="year"></span> Uzma Zuman. Status labels distinguish live, published and local work.</p></footer>
 <script src="script.js"></script>
 </body>
 </html>
