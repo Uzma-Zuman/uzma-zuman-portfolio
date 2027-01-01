@@ -11,3 +11,5 @@ Live portfolio: https://uzma-zuman.github.io/uzma-zuman-portfolio/
 - [Evidence Desk](https://evidence-desk-rho.vercel.app) — Live full-stack research paper triage and screening platform (Vercel + Neon Postgres). Source: https://github.com/Uzma-Zuman/evidence-desk
 - [Multi-Agent Research Assistant](https://github.com/Uzma-Zuman/multi-agent-research-assistant) — Multi-agent research assistant.
 - [Agentic RAG](https://github.com/Uzma-Zuman/agentic-rag) — Agentic retrieval-augmented generation.
+ Live: https://agentic-rag-tau-five.vercel.app
+Multi-Agent live: https://multi-agent-research-assistant-livid.vercel.app
